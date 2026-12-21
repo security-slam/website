@@ -46,7 +46,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: revanite-io/pvtr-publish-results/.github/workflows/publish.yml@v1
+    uses: revanite-io/pvtr-publish-results/.github/workflows/publish.yml@v2
     with:
       config: .pvtr/config.yml
       target: <namespace>/<target>@<version>
