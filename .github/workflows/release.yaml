@@ -21,7 +21,7 @@ jobs:
     permissions:
       contents: write # Create releases and push tags
       pull-requests: read # Read PR labels for release-drafter
-    uses: github-community-projects/ospo-reusable-workflows/.github/workflows/release-minimal.yaml@ee8277bd76ef808b3a6e0bdd1f5a46a520a12c5d # v2.3.1
+    uses: github-community-projects/ospo-reusable-workflows/.github/workflows/release-minimal.yaml@60ed57f0f0abe2be3f64659b0670aebd7c48ae68 # v2.5.0
     with:
       # Configuration file for release-drafter, relative to .github/
       release-config-name: release-drafter.yml
